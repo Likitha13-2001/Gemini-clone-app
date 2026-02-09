@@ -1,0 +1,165 @@
+.sidebar {
+    min-height: 100vh;
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #f0f4f9;
+    padding: 25px 15px;
+}
+
+.sidebar img{
+    width:24px;
+    height:24px;
+}
+
+.sidebar .menu{
+    display: block;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.sidebar .new-chat{
+    margin-top: 50px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    background-color: #e6eaf1;
+    border-radius: 50px;
+    font-size: 14px;
+    color: grey;
+    cursor: pointer;
+}
+.sidebar .new-chat:hover{
+    background-color: #d0d5db;
+}
+
+.sidebar .recent{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar .recent-title{
+    margin-bottom: 20px;
+    margin-top: 30px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.sidebar .recent-entry{
+    display: inline-flex;
+    align-items: start;
+    gap: 10px;
+    padding: 10px;
+    padding-right: 40px;
+    border-radius: 50px;
+    cursor: pointer;
+    color: #282828;
+}
+
+.sidebar .recent-entry:hover{
+   background-color: #e2e6eb; 
+}
+
+.sidebar .bottom{
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar .bottom-item{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    padding-right: 40px;
+    border-radius: 50px;
+    cursor: pointer;
+    color: #282828;
+}
+.sidebar .bottom-item:hover{
+   background-color: #e2e6eb; 
+}
+
+/* add to sidebar.css */
+.output-count-control { margin: 12px 0; }
+.control-title { font-size: 12px; margin-bottom: 6px; color: #666; }
+.numbers-row { display:flex; gap:8px; }
+.num-btn {
+  min-width:32px;
+  height:32px;
+  border-radius:8px;
+  border:1px solid #ddd;
+  background:transparent;
+  cursor:pointer;
+}
+.num-btn.selected {
+  background:#0b63ff;
+  color:#fff;
+  border-color:transparent;
+}
+
+.edit-container {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.edit-label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.edit-input {
+  width: 300px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.edit-input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.3);
+}
+
+.edit-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.save-btn {
+  padding: 8px 18px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.save-btn:hover {
+  background: #43a047;
+}
+
+.cancel-btn {
+  padding: 8px 18px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.cancel-btn:hover {
+  background: red;
+}
+
